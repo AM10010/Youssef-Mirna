@@ -477,10 +477,10 @@ body.started .row.g-3 > div:nth-child(6) .gallery-card { animation-delay: 7.5s; 
   }
 }
 /* ===== Story image ===== */
-.story-image-wrap{margin:3rem auto 0;max-width:22rem;position:relative}
+.story-image-wrap{margin:4rem auto 0;max-width:22rem;position:relative}
 .year-label{font-family:var(--font-heading);font-style:italic;color:var(--taupe);font-size:3.75rem;margin-bottom:-2.5rem;position:relative;z-index:0}
 .arched-frame{position:relative;overflow:hidden;aspect-ratio:3/4;border-radius:50% 50% .5rem .5rem / 30% 30% .5rem .5rem;box-shadow:0 20px 60px -15px rgba(139,115,85,.4)}
-.arched-frame img{width:100%;height:100%;object-fit:cover}
+.arched-frame img{width:100%;height:100%;object-fit:cover;display:block}
 .arched-fade{position:absolute;inset:0;background:linear-gradient(to top,rgba(245,239,230,.4),transparent 60%)}
 .story-text{margin:2.5rem auto 0;max-width:22rem;font-family:var(--font-heading);font-style:italic;color:var(--warm);line-height:1.6}
 
@@ -742,3 +742,6 @@ body.started .row.g-3 > div:nth-child(6) .gallery-card { animation-delay: 7.5s; 
 .married-msg{margin-top:.75rem;font-size:2.25rem;color:var(--brown);opacity:0;visibility:hidden;transform:translateY(12px);transition:opacity .8s ease,transform .8s ease,visibility .8s}
 .reveal-section.done .scratch-instruction{opacity:0}
 .reveal-section.done .married-msg{opacity:1;visibility:visible;transform:none}
+/* Story photo: show the full picture (balloons + shoes) */
+.arched-frame{aspect-ratio:745/1280;border-radius:50% 50% .5rem .5rem / 12% 12% .5rem .5rem}
+.arched-frame .ken-burns-img{animation:none}
