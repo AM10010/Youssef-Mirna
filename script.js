@@ -285,3 +285,17 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 })();
+// ===== RSVP: hide guest count when not attending =====
+(function(){
+  const form = document.getElementById('rsvp-form');
+  const field = document.getElementById('guests-field');
+  if(!form || !field) return;
+  const select = field.querySelector('select');
+  form.querySelectorAll('input[name="Attending"]').forEach((radio)=>{
+    radio.addEventListener('change', ()=>{
+      const no = form.querySelector('input[name="Attending"]:checked').value.indexOf('No') === 0;
+      field.hidden = no;
+      select.disabled = no;   // a disabled field is not sent
+    });
+  });
+})();

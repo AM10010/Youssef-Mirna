@@ -309,33 +309,34 @@
   </div>
 </section>
 
-<!-- SCENE 7: RSVP -->
-<!-- <section id="rsvp" class="scene section-sand text-center">
-  <div class="reveal">
-    <p class="eyebrow" data-i18n="kindly_reply">Kindly reply</p>
-    <h2 class="section-title" data-i18n="will_join">Send Us Your Wishes</h2>
-  </div>
-  <div class="reveal rsvp-wrap">
-<form id="rsvp-form" class="rsvp-form" action="https://formspree.io/f/xpqvwqrn" method="POST">
-  <input type="hidden" name="Groom" value="BEBO">
+<form id="rsvp-form" class="rsvp-form" action="https://formspree.io/f/mgaypeen" method="POST">
+  <input type="hidden" name="_subject" value="New RSVP - Youssef &amp; Mirna" />
   <div class="rsvp-field">
     <label data-i18n="your_name">Your name</label>
-    <input type="text" name="name" required placeholder="Full name" data-i18n-placeholder="full_name" />
+    <input type="text" name="Full name" required placeholder="Full name" data-i18n-placeholder="full_name" autocomplete="name" />
+  </div>
+  <div class="rsvp-field">
+    <label data-i18n="will_attend">Will you attend?</label>
+    <div class="rsvp-radios">
+      <label class="rsvp-radio"><input type="radio" name="Attending" value="Yes - attending" required /><span data-i18n="joyfully_yes">Joyfully yes</span></label>
+      <label class="rsvp-radio"><input type="radio" name="Attending" value="No - not attending" /><span data-i18n="regretfully_no">Regretfully no</span></label>
+    </div>
+  </div>
+  <div class="rsvp-field" id="guests-field">
+    <label for="guests-select" data-i18n="guests">Guests</label>
+    <select id="guests-select" name="Number of guests">
+      <option value="1" data-i18n="g1">1 person</option>
+      <option value="2" data-i18n="g2">2 people</option>
+      <option value="3" data-i18n="g3">3 people</option>
+      <option value="4" data-i18n="g4">4 people</option>
+    </select>
   </div>
   <div class="rsvp-field">
     <label data-i18n="comment_label">Message for the couple (optional)</label>
-    <textarea name="message" rows="3" placeholder="Write your wishes here..." data-i18n-placeholder="comment_placeholder"></textarea>
+    <textarea name="Message" rows="3" placeholder="Write your wishes here..." data-i18n-placeholder="comment_placeholder"></textarea>
   </div>
   <button type="submit" class="rsvp-btn"><span data-i18n="send_response">Send response</span><span class="shine"></span></button>
 </form>
-    <div id="rsvp-done" class="rsvp-done" hidden>
-      <div class="heartbeat big-heart">♥</div>
-      <p class="thanks font-script" data-i18n="thank_you">Thank you</p>
-      <p class="thanks-sub" data-i18n="thanks_sub">Your response has been received. We can't wait to share this day with you.</p>
-      <button type="button" id="rsvp-edit" class="link-btn" data-i18n="edit_response">Edit response</button>
-    </div>
-  </div>
-</section> -->
 
 <footer class="site-footer text-center">
   <div class="ornament"><span class="line light"></span><span class="heart light">♥</span><span class="line light"></span></div>

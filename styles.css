@@ -51,7 +51,7 @@ img{max-width:100%;display:block}
   flex-direction:column;
   align-items:center;
   gap:.6rem;
-  padding:2rem;
+  padding:1rem;
   max-width:26rem;
 }
 .intro-label{
@@ -743,5 +743,11 @@ body.started .row.g-3 > div:nth-child(6) .gallery-card { animation-delay: 7.5s; 
 .reveal-section.done .scratch-instruction{opacity:0}
 .reveal-section.done .married-msg{opacity:1;visibility:visible;transform:none}
 /* Story photo: show the full picture (balloons + shoes) */
-.arched-frame{aspect-ratio:745/1280;border-radius:50% 50% .5rem .5rem / 12% 12% .5rem .5rem}
+.arched-frame{aspect-ratio:745/1280}
 .arched-frame .ken-burns-img{animation:none}
+/* ===== RSVP: attendance + guests ===== */
+.rsvp-radio{position:relative}
+.rsvp-radio:has(input:focus-visible){outline:2px solid var(--brown);outline-offset:3px}
+.rsvp-field select{cursor:pointer}
+/* Move the names text upward */
+.names-content{top:-17vh}
