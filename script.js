@@ -286,16 +286,27 @@ document.addEventListener('DOMContentLoaded', function () {
   });
 })();
 // ===== RSVP: hide guest count when not attending =====
-(function(){
-  const form = document.getElementById('rsvp-form');
-  const field = document.getElementById('guests-field');
-  if(!form || !field) return;
-  const select = field.querySelector('select');
-  form.querySelectorAll('input[name="Attending"]').forEach((radio)=>{
-    radio.addEventListener('change', ()=>{
-      const no = form.querySelector('input[name="Attending"]:checked').value.indexOf('No') === 0;
-      field.hidden = no;
-      select.disabled = no;   // a disabled field is not sent
-    });
-  });
-})();
+ fetch(form.action, {
+      method: 'POST',
+      body: new FormData(form),
+      headers: { 'Accept': 'application/json' }
+    })
+    .then(
+      response => {
+        if(response.ok){
+          form.hidden = true;
+          if(done){
+            done.hidden = false;
+            done.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        } else {
+          alert('حصلت مشكلة في الإرسال، جرب تاني.');
+        }
+      },
+      // runs only when the request itself fails
+      (err) => {
+        console.error(err);
+        alert('حصلت مشكلة في الاتصال، جرب تاني.');
+      }
+    )
+    .finally(() => { if(btn) btn.disabled = false; });
